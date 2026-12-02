@@ -1,0 +1,9 @@
+.venv/
+venv/
+.mpi-deps/
+__pycache__/
+.idea/
+.vscode/
+*.pyc
+.env
+~$*
